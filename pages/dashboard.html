@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blood Group Management | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74dE6C2mT9j7l0Wl1q4e9QcFnoAVOz3GkXWuk94WCrrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+
+<body data-page="dashboard">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="logo">
+        <i class="fa-solid fa-droplet"></i>
+        <div>
+          <div>LifeLine</div>
+          <small>Blood Suite</small>
+        </div>
+      </div>
+      <nav>
+        <a href="dashboard.html" class="nav-link" data-page="dashboard"><i class="fa-solid fa-house-medical"></i>
+          Dashboard</a>
+        <a href="donors.html" class="nav-link" data-page="donors"><i class="fa-solid fa-users"></i> Donors</a>
+        <a href="stock.html" class="nav-link" data-page="stock"><i class="fa-solid fa-prescription-bottle"></i> Blood
+          Stock</a>
+        <a href="requests.html" class="nav-link" data-page="requests"><i class="fa-solid fa-envelope-open-text"></i>
+          Requests</a>
+        <a href="reports.html" class="nav-link" data-page="reports"><i class="fa-solid fa-chart-column"></i> Reports</a>
+        <a href="settings.html" class="nav-link" data-page="settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <span>Last sync • 2 mins ago</span>
+        <span class="profile-chip"><i class="fa-solid fa-user-nurse"></i> Nurse Riley</span>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="header">
+        <div>
+          <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+          <h1>Dashboard</h1>
+          <p class="muted">Real-time snapshot of your blood bank operations.</p>
+        </div>
+        <div class="actions">
+          <span class="tag"><i class="fa-solid fa-shield-heart"></i> Secure</span>
+          <button class="btn btn-outline">Export Summary</button>
+          <button class="btn btn-primary">Add Record</button>
+        </div>
+      </header>
+
+      <section>
+        <div class="card-grid">
+          <div class="card">
+            <h3>Total Donors</h3>
+            <p class="value">1,248</p>
+            <p class="muted">+12 new this week</p>
+          </div>
+          <div class="card">
+            <h3>Total Blood Units</h3>
+            <p class="value">892</p>
+            <p class="muted">Updated 5 mins ago</p>
+          </div>
+          <div class="card">
+            <h3>Today’s Donations</h3>
+            <p class="value">38</p>
+            <p class="muted">Across 6 camps</p>
+          </div>
+          <div class="card">
+            <h3>Pending Requests</h3>
+            <p class="value">14</p>
+            <p class="muted">5 critical</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Blood Stock Overview</h2>
+          <div class="page-toolbar">
+            <div class="filters">
+              <select>
+                <option>All Blood Groups</option>
+                <option>A+</option>
+                <option>O+</option>
+                <option>B+</option>
+              </select>
+              <select>
+                <option>Last 30 Days</option>
+                <option>Last 7 Days</option>
+                <option>Today</option>
+              </select>
+            </div>
+            <button class="btn btn-outline">Download CSV</button>
+          </div>
+        </div>
+        <div class="card">
+          <canvas id="bloodStockChart" height="200"></canvas>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Recent Donors</h2>
+          <button class="btn btn-outline">View All Donors</button>
+        </div>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Blood Group</th>
+                <th>Units</th>
+                <th>Donation Date</th>
+                <th>Phone</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Olivia Martin</td>
+                <td><span class="badge high">A+</span></td>
+                <td>2</td>
+                <td>21 Nov 2025</td>
+                <td>(480) 555-0112</td>
+              </tr>
+              <tr>
+                <td>Ethan Patel</td>
+                <td><span class="badge medium">O-</span></td>
+                <td>1</td>
+                <td>20 Nov 2025</td>
+                <td>(208) 555-0139</td>
+              </tr>
+              <tr>
+                <td>Priya Kapoor</td>
+                <td><span class="badge high">AB+</span></td>
+                <td>1</td>
+                <td>19 Nov 2025</td>
+                <td>(704) 555-0198</td>
+              </tr>
+              <tr>
+                <td>Michael Chen</td>
+                <td><span class="badge low">B-</span></td>
+                <td>2</td>
+                <td>18 Nov 2025</td>
+                <td>(206) 555-0189</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+
+</html>
+

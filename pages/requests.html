@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blood Group Management | Blood Requests</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74dE6C2mT9j7l0Wl1q4e9QcFnoAVOz3GkXWuk94WCrrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+
+<body data-page="requests">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="logo">
+        <i class="fa-solid fa-droplet"></i>
+        <div>
+          <div>LifeLine</div>
+          <small>Blood Suite</small>
+        </div>
+      </div>
+      <nav>
+        <a href="dashboard.html" class="nav-link" data-page="dashboard"><i class="fa-solid fa-house-medical"></i>
+          Dashboard</a>
+        <a href="donors.html" class="nav-link" data-page="donors"><i class="fa-solid fa-users"></i> Donors</a>
+        <a href="stock.html" class="nav-link" data-page="stock"><i class="fa-solid fa-prescription-bottle"></i> Blood
+          Stock</a>
+        <a href="requests.html" class="nav-link" data-page="requests"><i class="fa-solid fa-envelope-open-text"></i>
+          Requests</a>
+        <a href="reports.html" class="nav-link" data-page="reports"><i class="fa-solid fa-chart-column"></i> Reports</a>
+        <a href="settings.html" class="nav-link" data-page="settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <span>Emergency mode active</span>
+        <span class="profile-chip"><i class="fa-solid fa-user-nurse"></i> Nurse Riley</span>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="header">
+        <div>
+          <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+          <h1>Blood Requests</h1>
+          <p class="muted">Capture, track, and fulfill physician requests.</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-outline">Auto Assign</button>
+          <button class="btn btn-primary">New Request</button>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="card">
+          <h2>Request Blood</h2>
+          <form class="request-form" data-demo>
+            <div class="form-row">
+              <div>
+                <label for="patient-name">Patient Name</label>
+                <input id="patient-name" type="text" placeholder="Enter patient name" required />
+              </div>
+              <div>
+                <label for="required-group">Required Blood Group</label>
+                <select id="required-group" required>
+                  <option value="">Select group</option>
+                  <option>A+</option>
+                  <option>A-</option>
+                  <option>B+</option>
+                  <option>B-</option>
+                  <option>AB+</option>
+                  <option>AB-</option>
+                  <option>O+</option>
+                  <option>O-</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="required-units">Units Needed</label>
+                <input id="required-units" type="number" min="1" required />
+              </div>
+              <div>
+                <label for="doctor-name">Doctor</label>
+                <input id="doctor-name" type="text" placeholder="Consultant / Surgeon name" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="request-status">Status</label>
+                <select id="request-status" required>
+                  <option>Pending</option>
+                  <option>Approved</option>
+                  <option>Rejected</option>
+                </select>
+              </div>
+              <div>
+                <label for="request-notes">Notes</label>
+                <textarea id="request-notes" placeholder="Urgency, ward, transfusion prep"></textarea>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="reset" class="btn btn-outline">Reset</button>
+              <button type="submit" class="btn btn-primary">Save Request</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Request History</h2>
+          <button class="btn btn-outline">Export Requests</button>
+        </div>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Patient</th>
+                <th>Blood Group</th>
+                <th>Units</th>
+                <th>Doctor</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Jacob Laine</td>
+                <td>O+</td>
+                <td>4</td>
+                <td>Dr. Singh</td>
+                <td class="request-status status-pill pending">Pending</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="icon-btn approve" data-action="approve"><i class="fa-solid fa-check"></i></button>
+                    <button class="icon-btn reject" data-action="reject"><i class="fa-solid fa-xmark"></i></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Sofia Miles</td>
+                <td>AB-</td>
+                <td>2</td>
+                <td>Dr. Alvarez</td>
+                <td class="request-status status-pill approved">Approved</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="icon-btn approve" data-action="approve"><i class="fa-solid fa-check"></i></button>
+                    <button class="icon-btn reject" data-action="reject"><i class="fa-solid fa-xmark"></i></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Noah Carter</td>
+                <td>B+</td>
+                <td>1</td>
+                <td>Dr. Wu</td>
+                <td class="request-status status-pill pending">Pending</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="icon-btn approve" data-action="approve"><i class="fa-solid fa-check"></i></button>
+                    <button class="icon-btn reject" data-action="reject"><i class="fa-solid fa-xmark"></i></button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blood Group Management | Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74dE6C2mT9j7l0Wl1q4e9QcFnoAVOz3GkXWuk94WCrrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+
+<body data-page="settings">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="logo">
+        <i class="fa-solid fa-droplet"></i>
+        <div>
+          <div>LifeLine</div>
+          <small>Blood Suite</small>
+        </div>
+      </div>
+      <nav>
+        <a href="dashboard.html" class="nav-link" data-page="dashboard"><i class="fa-solid fa-house-medical"></i>
+          Dashboard</a>
+        <a href="donors.html" class="nav-link" data-page="donors"><i class="fa-solid fa-users"></i> Donors</a>
+        <a href="stock.html" class="nav-link" data-page="stock"><i class="fa-solid fa-prescription-bottle"></i> Blood
+          Stock</a>
+        <a href="requests.html" class="nav-link" data-page="requests"><i class="fa-solid fa-envelope-open-text"></i>
+          Requests</a>
+        <a href="reports.html" class="nav-link" data-page="reports"><i class="fa-solid fa-chart-column"></i> Reports</a>
+        <a href="settings.html" class="nav-link" data-page="settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <span>All systems operational</span>
+        <span class="profile-chip"><i class="fa-solid fa-user-nurse"></i> Nurse Riley</span>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="header">
+        <div>
+          <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+          <h1>Settings</h1>
+          <p class="muted">Manage hospital profile, staff accounts, and security.</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-outline">View Activity</button>
+          <button class="btn btn-primary">Save All</button>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="settings-grid">
+          <div class="settings-card">
+            <h3>Hospital Information</h3>
+            <form data-demo>
+              <label for="hospital-name">Hospital Name</label>
+              <input id="hospital-name" type="text" placeholder="St. Jude Medical Center" required />
+              <label for="hospital-address">Address</label>
+              <input id="hospital-address" type="text" placeholder="123 Health Ave, Seattle WA" required />
+              <label for="hospital-contact">Contact Number</label>
+              <input id="hospital-contact" type="tel" placeholder="+1 (206) 555-0111" />
+              <div class="form-actions">
+                <button class="btn btn-outline" type="reset">Reset</button>
+                <button class="btn btn-primary" type="submit">Update</button>
+              </div>
+            </form>
+          </div>
+          <div class="settings-card">
+            <h3>Add Staff Account</h3>
+            <form data-demo>
+              <label for="staff-name">Full Name</label>
+              <input id="staff-name" type="text" placeholder="Dr. Alexis Patel" required />
+              <label for="staff-email">Email</label>
+              <input id="staff-email" type="email" placeholder="apatel@hospital.org" required />
+              <label for="staff-role">Role</label>
+              <select id="staff-role" required>
+                <option value="">Select role</option>
+                <option>Administrator</option>
+                <option>Blood Bank Incharge</option>
+                <option>Technician</option>
+              </select>
+              <div class="form-actions">
+                <button class="btn btn-outline" type="reset">Clear</button>
+                <button class="btn btn-primary" type="submit">Invite</button>
+              </div>
+            </form>
+          </div>
+          <div class="settings-card">
+            <h3>Change Password</h3>
+            <form data-demo>
+              <label for="current-password">Current Password</label>
+              <input id="current-password" type="password" placeholder="••••••" required />
+              <label for="new-password">New Password</label>
+              <input id="new-password" type="password" placeholder="••••••" required />
+              <label for="confirm-password">Confirm Password</label>
+              <input id="confirm-password" type="password" placeholder="••••••" required />
+              <div class="form-actions">
+                <button class="btn btn-outline" type="reset">Cancel</button>
+                <button class="btn btn-primary" type="submit">Update Password</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blood Group Management | Donors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74dE6C2mT9j7l0Wl1q4e9QcFnoAVOz3GkXWuk94WCrrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+
+<body data-page="donors">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="logo">
+        <i class="fa-solid fa-droplet"></i>
+        <div>
+          <div>LifeLine</div>
+          <small>Blood Suite</small>
+        </div>
+      </div>
+      <nav>
+        <a href="dashboard.html" class="nav-link" data-page="dashboard"><i class="fa-solid fa-house-medical"></i>
+          Dashboard</a>
+        <a href="donors.html" class="nav-link" data-page="donors"><i class="fa-solid fa-users"></i> Donors</a>
+        <a href="stock.html" class="nav-link" data-page="stock"><i class="fa-solid fa-prescription-bottle"></i> Blood
+          Stock</a>
+        <a href="requests.html" class="nav-link" data-page="requests"><i class="fa-solid fa-envelope-open-text"></i>
+          Requests</a>
+        <a href="reports.html" class="nav-link" data-page="reports"><i class="fa-solid fa-chart-column"></i> Reports</a>
+        <a href="settings.html" class="nav-link" data-page="settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <span>Donor drive ongoing</span>
+        <span class="profile-chip"><i class="fa-solid fa-user-nurse"></i> Nurse Riley</span>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="header">
+        <div>
+          <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+          <h1>Donor Management</h1>
+          <p class="muted">Track donor history, eligibility, and contact info.</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-outline">Import CSV</button>
+          <button class="btn btn-primary" data-modal-target="#addDonorModal">Add Donor</button>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Blood Group</th>
+                <th>Phone</th>
+                <th>Last Donation</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Arya Nair</td>
+                <td>28</td>
+                <td><span class="badge high">O+</span></td>
+                <td>(402) 555-0111</td>
+                <td>18 Sep 2025</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="icon-btn"><i class="fa-solid fa-pen"></i></button>
+                    <button class="icon-btn"><i class="fa-solid fa-phone"></i></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Marcus Silva</td>
+                <td>34</td>
+                <td><span class="badge medium">B+</span></td>
+                <td>(509) 555-0199</td>
+                <td>02 Oct 2025</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="icon-btn"><i class="fa-solid fa-pen"></i></button>
+                    <button class="icon-btn"><i class="fa-solid fa-phone"></i></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Rina Dsouza</td>
+                <td>42</td>
+                <td><span class="badge low">AB-</span></td>
+                <td>(309) 555-0183</td>
+                <td>12 Jul 2025</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="icon-btn"><i class="fa-solid fa-pen"></i></button>
+                    <button class="icon-btn"><i class="fa-solid fa-phone"></i></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Daniel Park</td>
+                <td>24</td>
+                <td><span class="badge high">A-</span></td>
+                <td>(215) 555-0147</td>
+                <td>05 Nov 2025</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="icon-btn"><i class="fa-solid fa-pen"></i></button>
+                    <button class="icon-btn"><i class="fa-solid fa-phone"></i></button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal" id="addDonorModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Add New Donor</h3>
+        <button class="close-modal" data-close-modal>&times;</button>
+      </div>
+      <form data-demo>
+        <div class="form-row">
+          <div>
+            <label for="donor-name">Full Name</label>
+            <input type="text" id="donor-name" placeholder="Donor name" required />
+          </div>
+          <div>
+            <label for="donor-age">Age</label>
+            <input type="number" id="donor-age" min="18" max="65" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="donor-gender">Gender</label>
+            <select id="donor-gender" required>
+              <option value="">Select gender</option>
+              <option>Female</option>
+              <option>Male</option>
+              <option>Non-binary</option>
+            </select>
+          </div>
+          <div>
+            <label for="donor-phone">Phone</label>
+            <input type="tel" id="donor-phone" placeholder="(000) 000-0000" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="donor-address">Address</label>
+            <input type="text" id="donor-address" placeholder="Hospital Rd, City" required />
+          </div>
+          <div>
+            <label for="donor-blood-group">Blood Group</label>
+            <select id="donor-blood-group" required>
+              <option value="">Select group</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+              <option>O+</option>
+              <option>O-</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="donor-last">Last Donation Date</label>
+            <input type="date" id="donor-last" />
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-outline" data-close-modal>Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Donor</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+
+</html>
+

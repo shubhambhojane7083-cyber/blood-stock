@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital Blood Group Management | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74dE6C2mT9j7l0Wl1q4e9QcFnoAVOz3GkXWuk94WCrrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+
+<body class="login-page" data-page="login">
+  <div class="login-hero">
+    <span class="tag"><i class="fa-solid fa-droplet"></i> Lifeline</span>
+    <h1>Hospital Blood Group Management</h1>
+    <p>Monitor donors, requests, and stock levels in one modern workspace built exclusively for hospital transfusion
+      teams.</p>
+    <div class="hero-illustration">
+      <i class="fa-solid fa-hospital"></i>
+    </div>
+    <div>
+      <p><strong>Need Help?</strong></p>
+      <p>Email support@lifeline.health or call +1 (800) 555-0199</p>
+    </div>
+  </div>
+  <div class="login-form">
+    <div class="login-card">
+      <h2>Welcome Back</h2>
+      <p>Sign in with your staff credentials to continue.</p>
+      <form data-demo>
+        <div class="form-row">
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@hospital.org" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="••••••••" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <label>
+            <input type="checkbox" /> Keep me signed in for 30 days
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary" onclick="window.location.href='dashboard.html';return false;">
+          Sign In
+        </button>
+      </form>
+      <p class="support-text">
+        New staff member? <a href="#">Request system access</a>
+      </p>
+    </div>
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body>
+
+</html>
+

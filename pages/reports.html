@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blood Group Management | Reports</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74dE6C2mT9j7l0Wl1q4e9QcFnoAVOz3GkXWuk94WCrrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+
+<body data-page="reports">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="logo">
+        <i class="fa-solid fa-droplet"></i>
+        <div>
+          <div>LifeLine</div>
+          <small>Blood Suite</small>
+        </div>
+      </div>
+      <nav>
+        <a href="dashboard.html" class="nav-link" data-page="dashboard"><i class="fa-solid fa-house-medical"></i>
+          Dashboard</a>
+        <a href="donors.html" class="nav-link" data-page="donors"><i class="fa-solid fa-users"></i> Donors</a>
+        <a href="stock.html" class="nav-link" data-page="stock"><i class="fa-solid fa-prescription-bottle"></i> Blood
+          Stock</a>
+        <a href="requests.html" class="nav-link" data-page="requests"><i class="fa-solid fa-envelope-open-text"></i>
+          Requests</a>
+        <a href="reports.html" class="nav-link" data-page="reports"><i class="fa-solid fa-chart-column"></i> Reports</a>
+        <a href="settings.html" class="nav-link" data-page="settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <div class="sidebar-footer">
+        <span>Reporting window open</span>
+        <span class="profile-chip"><i class="fa-solid fa-user-nurse"></i> Nurse Riley</span>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="header">
+        <div>
+          <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+          <h1>Reports</h1>
+          <p class="muted">Audit-ready exports for donors, stock, and requests.</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-outline">Schedule Email</button>
+          <button class="btn btn-primary">Download All</button>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="report-actions">
+          <div class="report-card">
+            <h3><i class="fa-solid fa-file-pdf"></i> Daily Snapshot</h3>
+            <p class="description">Includes donations, usage, and remaining units.</p>
+            <button class="btn btn-primary">Download PDF</button>
+          </div>
+          <div class="report-card">
+            <h3><i class="fa-solid fa-calendar-days"></i> Monthly KPI</h3>
+            <p class="description">Trend analysis for management review.</p>
+            <button class="btn btn-outline">Generate PDF</button>
+          </div>
+          <div class="report-card">
+            <h3><i class="fa-solid fa-user-group"></i> Donor Directory</h3>
+            <p class="description">All registered donors with contact & eligibility.</p>
+            <button class="btn btn-outline">Export CSV</button>
+          </div>
+          <div class="report-card">
+            <h3><i class="fa-solid fa-prescription-bottle-medical"></i> Blood Stock Ledger</h3>
+            <p class="description">Inventory inflow/outflow with expiry alerts.</p>
+            <button class="btn btn-outline">Export CSV</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <div class="section-header">
+            <h2>Compliance Checklist</h2>
+            <button class="btn btn-outline">Download Template</button>
+          </div>
+          <div class="empty-state">
+            <p>Attach inspection documents, incident logs, and audit sign-offs to keep regulators satisfied.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+
+</html>
+
